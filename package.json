@@ -18,6 +18,7 @@
     "test": "npm --workspace=backend test && npm --workspace=frontend test"
   },
   "devDependencies": {
-    "concurrently": "^10.1.0"
+    "concurrently": "^10.1.0",
+    "jsdom": "^31.3.0"
   }
 }
